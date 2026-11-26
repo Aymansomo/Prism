@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Library → Riff (PC) reaches the listener's computer with plain http://<pc-ip>:6767, the Subsonic
+  listener SOPlayer/Riff opens on the home Wi-Fi, which has no certificate. The computer's address
+  changes with the network, so cleartext is permitted for every host in this build; Prism's own
+  services (YouTube Music, Cast, lyrics) keep using https.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
